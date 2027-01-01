@@ -1,0 +1,1724 @@
+{
+  "STAFF": [
+    {
+      "id": "sarah",
+      "name": "Sarah Anderson",
+      "role": "Nurse",
+      "verified": true,
+      "available": true,
+      "area": "Bole / Kazanchis",
+      "capacity": 4
+    },
+    {
+      "id": "selamN",
+      "name": "Selam Tesfaye",
+      "role": "Nurse",
+      "verified": true,
+      "available": true,
+      "area": "CMC / Bole",
+      "capacity": 4
+    },
+    {
+      "id": "emma",
+      "name": "Emma Clark",
+      "role": "Nurse",
+      "verified": false,
+      "available": false,
+      "area": "Bole",
+      "capacity": 3
+    },
+    {
+      "id": "okafor",
+      "name": "Dr. Samuel Okafor",
+      "role": "Doctor",
+      "verified": true,
+      "available": true,
+      "area": "Addis / Video",
+      "capacity": 8
+    },
+    {
+      "id": "amina",
+      "name": "Dr. Amina Yusuf",
+      "role": "Doctor",
+      "verified": true,
+      "available": true,
+      "area": "Video / Addis",
+      "capacity": 8
+    }
+  ],
+  "SERVICES": {
+    "family": "Family Care",
+    "executive": "Executive Health",
+    "digital": "Digital Consultation"
+  },
+  "FIXED_DATE": "2026-12-21",
+  "PAGES": {
+    "coordinator": [
+      [
+        "WORKSPACE",
+        "today",
+        "Today",
+        "\u2302"
+      ],
+      [
+        "",
+        "requests",
+        "Care Requests",
+        "\u25a3"
+      ],
+      [
+        "",
+        "patients",
+        "Patients",
+        "\u2659"
+      ],
+      [
+        "",
+        "visits",
+        "Schedule & Visits",
+        "\u25a6"
+      ],
+      [
+        "",
+        "proposals",
+        "Care Plans & Proposals",
+        "\u25a4"
+      ],
+      [
+        "",
+        "tasks",
+        "Tasks & Follow-ups",
+        "\u2611"
+      ],
+      [
+        "",
+        "messages",
+        "Messages",
+        "\u25cc"
+      ],
+      [
+        "",
+        "staff",
+        "Team & Assignments",
+        "\u2667"
+      ],
+      [
+        "",
+        "incidents",
+        "Urgent & Incidents",
+        "\u26a0"
+      ],
+      [
+        "",
+        "insights",
+        "Service Insights",
+        "\u25a5"
+      ],
+      [
+        "SUPPORT",
+        "help",
+        "How this works",
+        "?"
+      ]
+    ],
+    "doctor": [
+      [
+        "START HERE",
+        "today",
+        "Today",
+        "\u2302"
+      ],
+      [
+        "THREE SERVICES",
+        "family",
+        "Family Care",
+        "\u2661"
+      ],
+      [
+        "",
+        "executive",
+        "Executive Health",
+        "\u25a3"
+      ],
+      [
+        "",
+        "digital",
+        "Digital Consultation",
+        "\u25c9"
+      ],
+      [
+        "SCHEDULE",
+        "availability",
+        "My Availability",
+        "\u25f7"
+      ],
+      [
+        "",
+        "appointments",
+        "Appointments",
+        "\u25a6"
+      ],
+      [
+        "CLINICAL TOOLS",
+        "patients",
+        "My Patients",
+        "\u2659"
+      ],
+      [
+        "",
+        "medical",
+        "Medical Records",
+        "\u25a4"
+      ],
+      [
+        "",
+        "reports",
+        "Nurse Reports",
+        "\u2637"
+      ],
+      [
+        "",
+        "notes",
+        "Clinical Notes",
+        "\u270e"
+      ],
+      [
+        "",
+        "prescriptions",
+        "Prescriptions",
+        "\u271a"
+      ],
+      [
+        "",
+        "careplans",
+        "Clinical Care Plans",
+        "\u2637"
+      ],
+      [
+        "",
+        "messages",
+        "Care Team Messages",
+        "\u25cc"
+      ],
+      [
+        "CLINICAL LEAD",
+        "reviews",
+        "Clinical Reviews",
+        "\u2691"
+      ]
+    ],
+    "nurse": [
+      [
+        "TODAY",
+        "today",
+        "Today",
+        "\u2302"
+      ],
+      [
+        "",
+        "visits",
+        "My Visits",
+        "\u25a6"
+      ],
+      [
+        "",
+        "patients",
+        "My Patients",
+        "\u2659"
+      ],
+      [
+        "SERVICES",
+        "family",
+        "Family Care",
+        "\u2661"
+      ],
+      [
+        "",
+        "executive",
+        "Executive Health",
+        "\u25a3"
+      ],
+      [
+        "",
+        "digital",
+        "Consultation Support",
+        "\u25c9"
+      ],
+      [
+        "CLINICAL WORK",
+        "medical",
+        "Medical Records",
+        "\u25a4"
+      ],
+      [
+        "",
+        "medchecks",
+        "Medication Checks",
+        "\u271a"
+      ],
+      [
+        "",
+        "reports",
+        "Visit Reports",
+        "\u25a4"
+      ],
+      [
+        "",
+        "handover",
+        "Shift Handover",
+        "\u21c4"
+      ],
+      [
+        "COMMUNICATION",
+        "doctorupdates",
+        "Doctor Updates",
+        "\u25cc"
+      ],
+      [
+        "",
+        "messages",
+        "Messages",
+        "\u2709"
+      ],
+      [
+        "ACCOUNT",
+        "settings",
+        "My Shift & Settings",
+        "\u2699"
+      ]
+    ],
+    "operations": [
+      [
+        "WORKSPACE",
+        "today",
+        "Today",
+        "\u2302"
+      ],
+      [
+        "SERVICES",
+        "family",
+        "Family Care",
+        "\u2661"
+      ],
+      [
+        "",
+        "executive",
+        "Executive Health",
+        "\u25a3"
+      ],
+      [
+        "",
+        "digital",
+        "Digital Consultation",
+        "\u25c9"
+      ],
+      [
+        "OPERATIONS",
+        "visits",
+        "Visits & Bookings",
+        "\u25a6"
+      ],
+      [
+        "",
+        "readiness",
+        "Care Setup & Plans",
+        "\u2611"
+      ],
+      [
+        "",
+        "staff",
+        "Team & Coverage",
+        "\u2667"
+      ],
+      [
+        "",
+        "followthrough",
+        "Service Oversight",
+        "\u2691"
+      ],
+      [
+        "",
+        "incidents",
+        "Quality & Safety",
+        "\u26a0"
+      ],
+      [
+        "",
+        "messages",
+        "Customer Experience",
+        "\u25cc"
+      ],
+      [
+        "",
+        "insights",
+        "Service Performance",
+        "\u25a5"
+      ]
+    ],
+    "finance": [
+      [
+        "WORKSPACE",
+        "today",
+        "Today",
+        "\u2302"
+      ],
+      [
+        "SERVICES",
+        "family",
+        "Family Care",
+        "\u2661"
+      ],
+      [
+        "",
+        "executive",
+        "Executive Health",
+        "\u25a3"
+      ],
+      [
+        "",
+        "digital",
+        "Digital Consultation",
+        "\u25c9"
+      ],
+      [
+        "BILLING",
+        "agreements",
+        "Approved Agreements",
+        "\u25a4"
+      ],
+      [
+        "",
+        "invoices",
+        "Invoices",
+        "\u25a6"
+      ],
+      [
+        "",
+        "payments",
+        "Payments",
+        "\u21c4"
+      ],
+      [
+        "",
+        "reconciliation",
+        "Reconciliation",
+        "\u2611"
+      ],
+      [
+        "",
+        "billing",
+        "Billing Arrangements",
+        "\u25a3"
+      ],
+      [
+        "",
+        "refunds",
+        "Refunds & Adjustments",
+        "\u21b6"
+      ],
+      [
+        "",
+        "messages",
+        "Billing Support",
+        "\u25cc"
+      ],
+      [
+        "",
+        "insights",
+        "Financial Reports",
+        "\u25a5"
+      ]
+    ],
+    "bookings": [
+      [
+        "WORKSPACE",
+        "today",
+        "Today",
+        "\u2302"
+      ],
+      [
+        "SERVICES",
+        "digital",
+        "Digital Consultation",
+        "\u25c9"
+      ],
+      [
+        "",
+        "family",
+        "Family Care",
+        "\u2661"
+      ],
+      [
+        "",
+        "executive",
+        "Executive Health",
+        "\u25a3"
+      ],
+      [
+        "BOOKINGS",
+        "appointments",
+        "Appointments & Availability",
+        "\u25a6"
+      ],
+      [
+        "",
+        "messages",
+        "Customer Support",
+        "\u25cc"
+      ],
+      [
+        "",
+        "tasks",
+        "Follow-ups",
+        "\u2611"
+      ]
+    ],
+    "admin": [
+      [
+        "WORKSPACE",
+        "today",
+        "System Health",
+        "\u2302"
+      ],
+      [
+        "ACCESS",
+        "accounts",
+        "Staff Accounts",
+        "\u2667"
+      ],
+      [
+        "",
+        "permissions",
+        "Permissions",
+        "\u2691"
+      ],
+      [
+        "",
+        "audit",
+        "Audit History",
+        "\u25a4"
+      ],
+      [
+        "SYSTEM",
+        "integrations",
+        "Integrations",
+        "\u21c4"
+      ],
+      [
+        "",
+        "help",
+        "Deployment Notes",
+        "?"
+      ]
+    ],
+    "leadership": [
+      [
+        "WORKSPACE",
+        "today",
+        "Business Overview",
+        "\u2302"
+      ],
+      [
+        "SERVICES",
+        "family",
+        "Family Care",
+        "\u2661"
+      ],
+      [
+        "",
+        "executive",
+        "Executive Health",
+        "\u25a3"
+      ],
+      [
+        "",
+        "digital",
+        "Digital Consultation",
+        "\u25c9"
+      ],
+      [
+        "OVERSIGHT",
+        "insights",
+        "Service Performance",
+        "\u25a5"
+      ],
+      [
+        "",
+        "incidents",
+        "Quality Overview",
+        "\u26a0"
+      ],
+      [
+        "",
+        "invoices",
+        "Financial Summary",
+        "\u25a6"
+      ]
+    ]
+  },
+  "ROLE_NAMES": {
+    "coordinator": "Care Coordinator",
+    "doctor": "Doctor",
+    "nurse": "Nurse",
+    "operations": "Operations Manager",
+    "finance": "Finance Officer",
+    "bookings": "Support & Bookings",
+    "admin": "System Administrator",
+    "leadership": "Leadership Overview"
+  },
+  "db": {
+    "patients": [
+      {
+        "id": "p-almaz",
+        "name": "Almaz Bekele",
+        "dob": "1958-06-12",
+        "age": 68,
+        "sex": "Female",
+        "location": "Bole, Addis Ababa",
+        "service": [
+          "family"
+        ],
+        "doctorId": "okafor",
+        "nurseId": "sarah",
+        "requesterId": "selam",
+        "allergies": "Not verified",
+        "diagnoses": [
+          {
+            "name": "Hypertension",
+            "status": "Recorded, clinician confirmation needed"
+          }
+        ],
+        "medications": [
+          {
+            "name": "Medication history",
+            "dose": "Not yet verified",
+            "schedule": "Assessment needed"
+          }
+        ],
+        "treatment": "Assessment and care needs review pending.",
+        "history": "Medical history incomplete. Verify at assessment.",
+        "risks": "New ankle swelling reported. Clinical assessment required.",
+        "familySummaryAllowed": true,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Selam Bekele",
+            "relationship": "Daughter",
+            "country": "Sweden",
+            "contact": "WhatsApp",
+            "permission": "Verified",
+            "access": "Approved care summaries"
+          }
+        ]
+      },
+      {
+        "id": "p-kalkidan",
+        "name": "Kalkidan Alemu",
+        "dob": "1959-04-04",
+        "age": 67,
+        "sex": "Female",
+        "location": "CMC, Addis Ababa",
+        "service": [
+          "family"
+        ],
+        "doctorId": "okafor",
+        "nurseId": null,
+        "requesterId": "amanuel",
+        "allergies": "Not verified",
+        "diagnoses": [],
+        "medications": [],
+        "treatment": "Request received. Assessment not arranged.",
+        "history": "Awaiting assessment.",
+        "risks": "Not assessed",
+        "familySummaryAllowed": false,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Amanuel Alemu",
+            "relationship": "Son",
+            "country": "USA",
+            "contact": "WhatsApp",
+            "permission": "Verified",
+            "access": "Approved care summaries"
+          }
+        ]
+      },
+      {
+        "id": "p-noah",
+        "name": "Noah Wilson",
+        "dob": "1983-05-07",
+        "age": 43,
+        "sex": "Male",
+        "location": "Kazanchis, Addis Ababa",
+        "service": [
+          "executive"
+        ],
+        "doctorId": "okafor",
+        "nurseId": null,
+        "requesterId": "noah",
+        "allergies": "No allergies recorded, verification needed",
+        "diagnoses": [],
+        "medications": [],
+        "treatment": "Private executive health assessment and screening plan.",
+        "history": "History to be confirmed at initial assessment.",
+        "risks": "No specific risk documented",
+        "familySummaryAllowed": false,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Noah Wilson",
+            "relationship": "Self",
+            "country": "Ethiopia",
+            "contact": "Phone",
+            "permission": "Self",
+            "access": "Approved care summaries"
+          }
+        ]
+      },
+      {
+        "id": "p-hana",
+        "name": "Hana Tesfaye",
+        "dob": "1991-04-02",
+        "age": 35,
+        "sex": "Female",
+        "location": "Addis Ababa",
+        "service": [
+          "digital"
+        ],
+        "doctorId": "okafor",
+        "nurseId": null,
+        "requesterId": "hana",
+        "allergies": "Unknown",
+        "diagnoses": [],
+        "medications": [],
+        "treatment": "One-time video consultation requested.",
+        "history": "Patient-entered history pending verification.",
+        "risks": "Initial triage pending",
+        "familySummaryAllowed": false,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Hana Tesfaye",
+            "relationship": "Self",
+            "country": "Ethiopia",
+            "contact": "Phone",
+            "permission": "Self",
+            "access": "Approved care summaries"
+          }
+        ]
+      },
+      {
+        "id": "p-ethan",
+        "name": "Ethan Brown",
+        "dob": "1954-02-11",
+        "age": 72,
+        "sex": "Male",
+        "location": "Bole, Addis Ababa",
+        "service": [
+          "family"
+        ],
+        "doctorId": "okafor",
+        "nurseId": "sarah",
+        "requesterId": "rachel",
+        "allergies": "Not yet verified",
+        "diagnoses": [
+          {
+            "name": "Type 2 diabetes",
+            "status": "Recorded diagnosis"
+          }
+        ],
+        "medications": [
+          {
+            "name": "Metformin",
+            "dose": "500 mg",
+            "schedule": "09:00 oral, per current recorded order"
+          }
+        ],
+        "treatment": "Blood glucose observations, medication adherence and general wellbeing checks.",
+        "history": "Diabetes follow-up. Confirm full medical history with clinician.",
+        "risks": "Review elevated glucose observation with doctor.",
+        "familySummaryAllowed": true,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Rachel Brown",
+            "relationship": "Authorized family contact",
+            "country": "UK",
+            "contact": "WhatsApp",
+            "permission": "Verified",
+            "access": "Approved care summaries"
+          }
+        ]
+      },
+      {
+        "id": "p-grace",
+        "name": "Grace Williams",
+        "dob": "1948-11-18",
+        "age": 78,
+        "sex": "Female",
+        "location": "Kazanchis, Addis Ababa",
+        "service": [
+          "family"
+        ],
+        "doctorId": "okafor",
+        "nurseId": "selamN",
+        "requesterId": "rachel",
+        "allergies": "Not verified",
+        "diagnoses": [],
+        "medications": [],
+        "treatment": "Mobility support and regular nursing observation.",
+        "history": "Mobility support needs assessment completed.",
+        "risks": "Fall-risk precautions require review.",
+        "familySummaryAllowed": true,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Rachel Brown",
+            "relationship": "Authorized family contact",
+            "country": "UK",
+            "contact": "WhatsApp",
+            "permission": "Verified",
+            "access": "Approved care summaries"
+          }
+        ]
+      },
+      {
+        "id": "p-olivia",
+        "name": "Olivia Martinez",
+        "dob": "1984-05-12",
+        "age": 42,
+        "sex": "Female",
+        "location": "Bole, Addis Ababa",
+        "service": [
+          "family"
+        ],
+        "doctorId": "okafor",
+        "nurseId": "sarah",
+        "requesterId": "daniel",
+        "allergies": "No allergies recorded, verify",
+        "diagnoses": [
+          {
+            "name": "Hypertension",
+            "status": "Recorded diagnosis"
+          }
+        ],
+        "medications": [
+          {
+            "name": "Amlodipine",
+            "dose": "5 mg",
+            "schedule": "Per current recorded prescription"
+          }
+        ],
+        "treatment": "Blood pressure monitoring and follow-up.",
+        "history": "History of blood-pressure follow-ups.",
+        "risks": "Observe trend and report concerning changes.",
+        "familySummaryAllowed": true,
+        "status": "Active",
+        "family": [
+          {
+            "name": "Daniel Martinez",
+            "relationship": "Authorized family contact",
+            "country": "Sweden",
+            "contact": "WhatsApp",
+            "permission": "Verified",
+            "access": "Approved care summaries"
+          }
+        ]
+      }
+    ],
+    "customers": [
+      {
+        "id": "selam",
+        "name": "Selam Bekele",
+        "country": "Sweden",
+        "relation": "Daughter",
+        "patientId": "p-almaz"
+      },
+      {
+        "id": "amanuel",
+        "name": "Amanuel Alemu",
+        "country": "USA",
+        "relation": "Son",
+        "patientId": "p-kalkidan"
+      },
+      {
+        "id": "noah",
+        "name": "Noah Wilson",
+        "country": "Ethiopia",
+        "relation": "Self",
+        "patientId": "p-noah"
+      },
+      {
+        "id": "hana",
+        "name": "Hana Tesfaye",
+        "country": "Ethiopia",
+        "relation": "Self",
+        "patientId": "p-hana"
+      },
+      {
+        "id": "rachel",
+        "name": "Rachel Brown",
+        "country": "UK",
+        "relation": "Authorized family contact",
+        "patientId": "p-ethan"
+      },
+      {
+        "id": "daniel",
+        "name": "Daniel Martinez",
+        "country": "Sweden",
+        "relation": "Authorized family contact",
+        "patientId": "p-olivia"
+      }
+    ],
+    "requests": [
+      {
+        "id": "REQ-401",
+        "patientId": "p-almaz",
+        "customerId": "selam",
+        "service": "family",
+        "status": "Proposal sent",
+        "owner": "Linda Parker",
+        "next": "Follow up with Selam on private proposal",
+        "due": "Today",
+        "assessment": "Completed",
+        "proposalId": "CP-301",
+        "history": [
+          [
+            "21 Dec",
+            "Clinically reviewed, privately priced proposal sent"
+          ],
+          [
+            "20 Dec",
+            "Family contacted and needs assessed"
+          ]
+        ],
+        "patientName": "Almaz Bekele",
+        "requester": "Selam Bekele",
+        "country": "Sweden",
+        "contact": "WhatsApp",
+        "need": "Follow up with Selam on private proposal",
+        "created": "21 Dec"
+      },
+      {
+        "id": "REQ-402",
+        "patientId": "p-kalkidan",
+        "customerId": "amanuel",
+        "service": "family",
+        "status": "Assessment arranged",
+        "owner": "Linda Parker",
+        "next": "Complete clinical assessment",
+        "due": "Today",
+        "assessment": "Scheduled",
+        "proposalId": null,
+        "history": [
+          [
+            "21 Dec",
+            "New Family Care request"
+          ]
+        ],
+        "patientName": "Kalkidan Alemu",
+        "requester": "Amanuel Alemu",
+        "country": "USA",
+        "contact": "WhatsApp",
+        "need": "Contact Amanuel",
+        "created": "21 Dec"
+      },
+      {
+        "id": "REQ-403",
+        "patientId": "p-noah",
+        "customerId": "noah",
+        "service": "executive",
+        "status": "Proposal approved",
+        "owner": "Linda Parker",
+        "next": "Arrange qualified staff and first visit",
+        "due": "Tomorrow",
+        "assessment": "Completed",
+        "proposalId": "CP-302",
+        "history": [
+          [
+            "20 Dec",
+            "Customer approved private proposal"
+          ],
+          [
+            "19 Dec",
+            "Proposal sent"
+          ]
+        ],
+        "patientName": "Noah Wilson",
+        "requester": "Noah Wilson",
+        "country": "Ethiopia",
+        "contact": "Phone",
+        "need": "Arrange qualified staff and first visit",
+        "created": "21 Dec"
+      },
+      {
+        "id": "REQ-404",
+        "patientId": "p-hana",
+        "customerId": "hana",
+        "service": "digital",
+        "status": "Doctor confirmation pending",
+        "owner": "Digital Bookings",
+        "next": "Doctor confirms proposed time",
+        "due": "Today",
+        "assessment": "Not needed",
+        "proposalId": null,
+        "history": [
+          [
+            "21 Dec",
+            "Video request received"
+          ]
+        ],
+        "patientName": "Hana Tesfaye",
+        "requester": "Hana Tesfaye",
+        "country": "Ethiopia",
+        "contact": "Phone",
+        "need": "Doctor confirms proposed time",
+        "created": "21 Dec"
+      }
+    ],
+    "plans": [
+      {
+        "id": "CP-301",
+        "patientId": "p-almaz",
+        "customerId": "selam",
+        "service": "family",
+        "price": 3200,
+        "frequency": "Two nursing home visits per week",
+        "scope": "Care coordination; nursing visits; authorized family updates",
+        "version": 1,
+        "clinical": true,
+        "finance": true,
+        "customer": false,
+        "consent": true,
+        "billing": "Manual invoice",
+        "staffReady": false,
+        "firstVisit": false,
+        "status": "Proposal sent",
+        "operationallyReady": false,
+        "clinicalRecommendation": "",
+        "modificationNote": "",
+        "clinicalFollowUp": ""
+      },
+      {
+        "id": "CP-302",
+        "patientId": "p-noah",
+        "customerId": "noah",
+        "service": "executive",
+        "price": 12000,
+        "frequency": "Monthly assessments with agreed follow-ups",
+        "scope": "Private health assessment; coordinated screenings; follow-up",
+        "version": 1,
+        "clinical": true,
+        "finance": true,
+        "customer": true,
+        "consent": true,
+        "billing": "Manual invoice",
+        "staffReady": false,
+        "firstVisit": false,
+        "status": "Setup pending",
+        "operationallyReady": false,
+        "clinicalRecommendation": "",
+        "modificationNote": "",
+        "clinicalFollowUp": ""
+      },
+      {
+        "id": "CP-303",
+        "patientId": "p-ethan",
+        "customerId": "rachel",
+        "service": "family",
+        "price": 3500,
+        "frequency": "Two visits per week",
+        "scope": "Diabetes support; nursing observation; clinician follow-up",
+        "version": 1,
+        "clinical": true,
+        "finance": true,
+        "customer": true,
+        "consent": true,
+        "billing": "Manual invoice",
+        "staffReady": true,
+        "firstVisit": true,
+        "status": "Active",
+        "operationallyReady": true,
+        "clinicalRecommendation": "",
+        "modificationNote": "",
+        "clinicalFollowUp": ""
+      },
+      {
+        "id": "CP-304",
+        "patientId": "p-olivia",
+        "customerId": "daniel",
+        "service": "family",
+        "price": 3500,
+        "frequency": "Weekly nursing visits",
+        "scope": "Blood pressure monitoring and family updates",
+        "version": 1,
+        "clinical": true,
+        "finance": true,
+        "customer": true,
+        "consent": true,
+        "billing": "Manual invoice",
+        "staffReady": true,
+        "firstVisit": true,
+        "status": "Active",
+        "operationallyReady": true,
+        "clinicalRecommendation": "",
+        "modificationNote": "",
+        "clinicalFollowUp": ""
+      },
+      {
+        "id": "CP-305",
+        "patientId": "p-grace",
+        "customerId": "rachel",
+        "service": "family",
+        "price": 3400,
+        "frequency": "Three nursing visits per week",
+        "scope": "Mobility support; fall-risk observation; clinician follow-up",
+        "version": 1,
+        "clinical": false,
+        "finance": true,
+        "customer": false,
+        "consent": true,
+        "billing": "Manual invoice",
+        "staffReady": false,
+        "firstVisit": false,
+        "status": "Draft",
+        "clinicalRecommendation": "",
+        "modificationNote": "",
+        "clinicalFollowUp": "",
+        "operationallyReady": false
+      }
+    ],
+    "visits": [
+      {
+        "id": "VIS-201",
+        "patientId": "p-ethan",
+        "service": "family",
+        "type": "Nurse home visit",
+        "date": "22 Dec \u00b7 09:00 EAT",
+        "staff": "sarah",
+        "status": "Assigned",
+        "note": "Blood glucose monitoring, medication check and general wellbeing.",
+        "dueDate": "2026-12-22"
+      },
+      {
+        "id": "VIS-202",
+        "patientId": "p-kalkidan",
+        "service": "family",
+        "type": "Initial needs assessment",
+        "date": "23 Dec \u00b7 10:00 EAT",
+        "staff": null,
+        "status": "Needs assignment",
+        "note": "Assessment, confirm history, scope and consent.",
+        "dueDate": "2026-12-23"
+      },
+      {
+        "id": "VIS-203",
+        "patientId": "p-noah",
+        "service": "executive",
+        "type": "Executive office visit",
+        "date": "23 Dec \u00b7 11:30 EAT",
+        "staff": null,
+        "status": "Needs assignment",
+        "note": "Awaiting staff and visit confirmation.",
+        "dueDate": "2026-12-23"
+      },
+      {
+        "id": "VIS-204",
+        "patientId": "p-grace",
+        "service": "family",
+        "type": "Nurse home visit",
+        "date": "21 Dec \u00b7 10:30 EAT",
+        "staff": "selamN",
+        "status": "Missed",
+        "note": "Replacement visit and family notification needed.",
+        "dueDate": "2026-12-21"
+      },
+      {
+        "id": "VIS-205",
+        "patientId": "p-olivia",
+        "service": "family",
+        "type": "Nurse home visit",
+        "date": "21 Dec \u00b7 08:00 EAT",
+        "staff": "sarah",
+        "status": "Completed",
+        "note": "Routine blood pressure assessment.",
+        "dueDate": "2026-12-21"
+      },
+      {
+        "id": "VIS-206",
+        "patientId": "p-hana",
+        "service": "digital",
+        "type": "Video doctor consultation",
+        "date": "22 Dec \u00b7 14:00 EAT",
+        "staff": "okafor",
+        "status": "Doctor confirmation pending",
+        "doctorConfirmed": false,
+        "note": "One-time remote clinical consultation.",
+        "dueDate": "2026-12-22"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "INV-1001",
+        "planId": "CP-303",
+        "patientId": "p-ethan",
+        "customerId": "rachel",
+        "service": "family",
+        "amount": 3500,
+        "status": "Issued",
+        "due": "27 Dec 2026",
+        "period": "Dec 2026",
+        "reference": "",
+        "type": "Monthly",
+        "items": [
+          {
+            "desc": "Family Care monthly care",
+            "qty": 1,
+            "amount": 3500
+          }
+        ],
+        "issued": "15 Dec 2026"
+      },
+      {
+        "id": "INV-1002",
+        "planId": "CP-304",
+        "patientId": "p-olivia",
+        "customerId": "daniel",
+        "service": "family",
+        "amount": 3500,
+        "status": "Paid",
+        "due": "20 Dec 2026",
+        "period": "Dec 2026",
+        "reference": "SIM-BANK-9021",
+        "type": "Monthly",
+        "items": [
+          {
+            "desc": "Family Care monthly care",
+            "qty": 1,
+            "amount": 3500
+          }
+        ],
+        "issued": "15 Dec 2026"
+      },
+      {
+        "id": "INV-1003",
+        "planId": null,
+        "patientId": "p-hana",
+        "customerId": "hana",
+        "service": "digital",
+        "amount": 800,
+        "status": "Issued",
+        "due": "Before booking confirmation",
+        "period": "One time",
+        "reference": "",
+        "type": "One-time",
+        "items": [
+          {
+            "desc": "Digital consultation fee",
+            "qty": 1,
+            "amount": 800
+          }
+        ],
+        "issued": "15 Dec 2026"
+      }
+    ],
+    "payments": [
+      {
+        "id": "PAY-201",
+        "invoiceId": "INV-1001",
+        "status": "Reported",
+        "method": "Transfer reported by customer",
+        "reference": "",
+        "amount": 3500,
+        "statementRef": "",
+        "reconciled": false
+      },
+      {
+        "id": "PAY-202",
+        "invoiceId": "INV-1002",
+        "status": "Verified",
+        "method": "Manual invoice",
+        "reference": "SIM-BANK-9021",
+        "amount": 3500,
+        "statementRef": "SIM-BANK-9021",
+        "reconciled": true
+      }
+    ],
+    "incidents": [
+      {
+        "id": "INC-101",
+        "patientId": "p-almaz",
+        "visitId": null,
+        "kind": "Clinical concern",
+        "severity": "Urgent",
+        "description": "Family reported new ankle swelling and discomfort.",
+        "owner": "Unassigned",
+        "status": "Open",
+        "clinicalReviewed": false,
+        "outcome": "",
+        "history": [
+          "Family reported symptoms. Clinical contact needed."
+        ]
+      },
+      {
+        "id": "INC-102",
+        "patientId": "p-grace",
+        "visitId": "VIS-204",
+        "kind": "Missed visit",
+        "severity": "Same day",
+        "description": "Scheduled nurse home visit did not take place.",
+        "owner": "Linda Parker",
+        "status": "Being handled",
+        "clinicalReviewed": false,
+        "outcome": "",
+        "history": [
+          "Coordinator notified, replacement visit needed."
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "id": "TASK-101",
+        "title": "Contact Amanuel about new Family Care request",
+        "owner": "Linda Parker",
+        "role": "coordinator",
+        "patientId": "p-kalkidan",
+        "link": "REQ-402",
+        "due": "Today",
+        "status": "Open",
+        "outcome": "",
+        "dueDate": "2026-12-21"
+      },
+      {
+        "id": "TASK-102",
+        "title": "Arrange assessment for Almaz",
+        "owner": "Linda Parker",
+        "role": "coordinator",
+        "patientId": "p-almaz",
+        "link": "REQ-401",
+        "due": "Today",
+        "status": "Open",
+        "outcome": "",
+        "dueDate": "2026-12-21"
+      },
+      {
+        "id": "TASK-103",
+        "title": "Arrange replacement visit for Grace",
+        "owner": "Linda Parker",
+        "role": "coordinator",
+        "patientId": "p-grace",
+        "link": "VIS-204",
+        "due": "Today",
+        "status": "Open",
+        "outcome": "",
+        "dueDate": "2026-12-21"
+      },
+      {
+        "id": "TASK-104",
+        "title": "Review swelling concern for Almaz",
+        "owner": "Dr. Samuel Okafor",
+        "role": "doctor",
+        "patientId": "p-almaz",
+        "link": "INC-101",
+        "due": "Urgent",
+        "status": "Open",
+        "outcome": "",
+        "dueDate": "2026-12-21"
+      },
+      {
+        "id": "TASK-105",
+        "title": "Submit overdue nursing follow-up for Grace",
+        "owner": "Selam Tesfaye",
+        "role": "nurse",
+        "patientId": "p-grace",
+        "link": "VIS-204",
+        "due": "18 Dec",
+        "dueDate": "2026-12-18",
+        "status": "Open",
+        "outcome": ""
+      }
+    ],
+    "reports": [
+      {
+        "id": "NR-201",
+        "visitId": "VIS-205",
+        "patientId": "p-olivia",
+        "nurse": "Sarah Anderson",
+        "vitals": "BP 138/86 mmHg",
+        "observations": "BP recorded. Patient reports no new symptoms.",
+        "status": "Submitted",
+        "doctorReview": "Needs review",
+        "date": "21 Dec 08:35 EAT",
+        "reviewStatus": "Needs review"
+      },
+      {
+        "id": "NR-202",
+        "visitId": "VIS-201",
+        "patientId": "p-ethan",
+        "nurse": "Sarah Anderson",
+        "vitals": "Glucose 198 mg/dL, BP 128/82 mmHg",
+        "observations": "Glucose reading needs context and clinician review.",
+        "status": "Draft",
+        "doctorReview": "Not submitted",
+        "date": "21 Dec 09:00 EAT",
+        "reviewStatus": "Not submitted"
+      }
+    ],
+    "vitals": [
+      {
+        "id": "VT-201",
+        "patientId": "p-ethan",
+        "type": "Blood glucose",
+        "value": "198",
+        "unit": "mg/dL",
+        "date": "21 Dec 08:15 EAT",
+        "by": "Sarah Anderson",
+        "note": "Fasting status not verified",
+        "visitId": "VIS-201",
+        "status": "Submitted"
+      },
+      {
+        "id": "VT-202",
+        "patientId": "p-olivia",
+        "type": "Blood pressure",
+        "value": "138/86",
+        "unit": "mmHg",
+        "date": "21 Dec 08:30 EAT",
+        "by": "Sarah Anderson",
+        "note": "Routine follow-up",
+        "visitId": "VIS-205",
+        "status": "Submitted"
+      }
+    ],
+    "medchecks": [
+      {
+        "id": "MED-201",
+        "patientId": "p-ethan",
+        "visitId": "VIS-201",
+        "name": "Metformin 500 mg",
+        "due": "09:00",
+        "status": "Not recorded",
+        "note": ""
+      },
+      {
+        "id": "MED-202",
+        "patientId": "p-olivia",
+        "visitId": "VIS-205",
+        "name": "Amlodipine 5 mg",
+        "due": "09:00",
+        "status": "Reported taken",
+        "note": "Patient reported adherence"
+      }
+    ],
+    "handovers": [
+      {
+        "id": "HND-201",
+        "patientId": "p-ethan",
+        "from": "Sarah Anderson",
+        "to": "Incoming nurse",
+        "text": "Review glucose result and any clinician response before next scheduled visit.",
+        "status": "Awaiting acknowledgment"
+      }
+    ],
+    "notes": [
+      {
+        "id": "NOTE-201",
+        "patientId": "p-olivia",
+        "doctor": "Dr. Samuel Okafor",
+        "type": "Follow-up consultation",
+        "text": "Blood pressure follow-up. Review trend and planned assessments.",
+        "status": "Draft",
+        "date": "21 Dec",
+        "reviewStatus": "Draft"
+      }
+    ],
+    "messages": [
+      {
+        "id": "MSG-201",
+        "patientId": "p-almaz",
+        "from": "Selam Bekele",
+        "category": "Care Coordination",
+        "subject": "When can the assessment take place?",
+        "status": "Open",
+        "owner": "Linda Parker",
+        "body": "When can the assessment take place?. Please review this linked conversation and record the next response.",
+        "when": "09:24",
+        "unread": true,
+        "starred": true,
+        "folder": "inbox",
+        "to": "Linda Parker",
+        "thread": [
+          {
+            "from": "Selam Bekele",
+            "when": "09:24",
+            "text": "When can the assessment take place?. Please review this linked conversation and record the next response."
+          }
+        ]
+      },
+      {
+        "id": "MSG-202",
+        "patientId": "p-hana",
+        "from": "Hana Tesfaye",
+        "category": "Booking",
+        "subject": "Please confirm the video consultation time",
+        "status": "Open",
+        "owner": "Digital Bookings",
+        "body": "Please confirm the video consultation time. Please review this linked conversation and record the next response.",
+        "when": "10:05",
+        "unread": true,
+        "starred": false,
+        "folder": "inbox",
+        "to": "Digital Bookings",
+        "thread": [
+          {
+            "from": "Hana Tesfaye",
+            "when": "10:05",
+            "text": "Please confirm the video consultation time. Please review this linked conversation and record the next response."
+          }
+        ]
+      },
+      {
+        "id": "MSG-203",
+        "patientId": "p-ethan",
+        "from": "Rachel Brown",
+        "category": "Billing",
+        "subject": "Question about the December invoice",
+        "status": "Open",
+        "owner": "Finance Officer",
+        "body": "Question about the December invoice. Please review this linked conversation and record the next response.",
+        "when": "11:40",
+        "unread": true,
+        "starred": false,
+        "folder": "inbox",
+        "to": "Finance Officer",
+        "thread": [
+          {
+            "from": "Rachel Brown",
+            "when": "11:40",
+            "text": "Question about the December invoice. Please review this linked conversation and record the next response."
+          }
+        ]
+      }
+    ],
+    "refunds": [
+      {
+        "id": "RF-201",
+        "invoiceId": "INV-1002",
+        "amount": 3500,
+        "reason": "Customer asked for billing review",
+        "status": "Under review",
+        "outcome": "",
+        "type": "Full refund",
+        "requestedBy": "Daniel Martinez",
+        "requestedAt": "21 Dec 2026",
+        "originalAmount": 3500,
+        "method": "Return to original payment method",
+        "approval": "Pending approval",
+        "approvedBy": ""
+      }
+    ],
+    "availability": {
+      "okafor": {
+        "video": [
+          "Mon 09:00\u201312:00",
+          "Tue 14:00\u201317:00",
+          "Wed 13:00\u201316:00"
+        ],
+        "visits": [
+          "Tue 09:00\u201313:00"
+        ],
+        "timeOff": []
+      },
+      "amina": {
+        "video": [
+          "Mon 13:00\u201317:00",
+          "Tue 14:00\u201317:00"
+        ],
+        "visits": [],
+        "timeOff": []
+      }
+    },
+    "accounts": [
+      {
+        "name": "Linda Parker",
+        "role": "Care Coordinator",
+        "status": "Active",
+        "mfa": "Not configured"
+      },
+      {
+        "name": "Dr. Samuel Okafor",
+        "role": "Doctor",
+        "status": "Active",
+        "mfa": "Not configured"
+      },
+      {
+        "name": "Sarah Anderson",
+        "role": "Nurse",
+        "status": "Active",
+        "mfa": "Not configured"
+      },
+      {
+        "name": "Finance Officer",
+        "role": "Finance Officer",
+        "status": "Active",
+        "mfa": "Not configured"
+      },
+      {
+        "name": "Emma Clark",
+        "role": "Nurse",
+        "status": "Access withheld, credential pending",
+        "mfa": "Not configured"
+      }
+    ],
+    "audit": [
+      {
+        "at": "21 Dec \u00b7 08:30",
+        "who": "System",
+        "what": "Workspace records initialized"
+      }
+    ],
+    "customerUpdates": [],
+    "prescriptions": [
+      {
+        "id": "RX-301",
+        "patientId": "p-ethan",
+        "drug": "Metformin",
+        "dose": "500 mg",
+        "route": "Oral",
+        "frequency": "Once daily",
+        "duration": "Ongoing",
+        "quantity": "30 tablets",
+        "instructions": "Take with breakfast. Recheck glucose trend.",
+        "indication": "Type 2 diabetes",
+        "allergyCheck": "Allergies not fully verified",
+        "status": "Signed",
+        "doctor": "Dr. Samuel Okafor",
+        "date": "18 Dec 2026"
+      },
+      {
+        "id": "RX-302",
+        "patientId": "p-olivia",
+        "drug": "Amlodipine",
+        "dose": "5 mg",
+        "route": "Oral",
+        "frequency": "Once daily",
+        "duration": "Ongoing",
+        "quantity": "30 tablets",
+        "instructions": "Take in the morning. Monitor blood pressure.",
+        "indication": "Hypertension",
+        "allergyCheck": "No allergies recorded, verify",
+        "status": "Signed",
+        "doctor": "Dr. Samuel Okafor",
+        "date": "12 Dec 2026"
+      }
+    ],
+    "bankLines": [
+      {
+        "id": "BNK-11",
+        "date": "20 Dec 2026",
+        "reference": "SIM-BANK-9021",
+        "amount": 3500,
+        "matchedInvoice": "INV-1002",
+        "status": "Matched"
+      },
+      {
+        "id": "BNK-12",
+        "date": "21 Dec 2026",
+        "reference": "SIM-BANK-4410",
+        "amount": 3500,
+        "matchedInvoice": "",
+        "status": "Unmatched"
+      }
+    ],
+    "discrepancies": [
+      {
+        "id": "DSC-101",
+        "invoiceId": "INV-1001",
+        "paymentId": "PAY-201",
+        "type": "Unverified payment",
+        "detail": "Customer reported a transfer. Finance has not verified the received amount against the invoice.",
+        "status": "Open",
+        "resolution": ""
+      }
+    ],
+    "oversightLog": [],
+    "labs": [
+      {
+        "id": "LAB-101",
+        "patientId": "p-ethan",
+        "name": "HbA1c placeholder",
+        "date": "18 Dec 2026",
+        "status": "On file, values not invented"
+      },
+      {
+        "id": "LAB-102",
+        "patientId": "p-olivia",
+        "name": "Basic metabolic panel placeholder",
+        "date": "12 Dec 2026",
+        "status": "On file, values not invented"
+      }
+    ],
+    "doctorSlots": {
+      "video": {
+        "2026-12-21|09:00": true,
+        "2026-12-21|11:30": false,
+        "2026-12-21|14:00": true,
+        "2026-12-21|16:30": false,
+        "2026-12-22|09:00": true,
+        "2026-12-22|11:30": false,
+        "2026-12-22|14:00": true,
+        "2026-12-22|16:30": false,
+        "2026-12-23|09:00": true,
+        "2026-12-23|11:30": false,
+        "2026-12-23|14:00": true,
+        "2026-12-23|16:30": false,
+        "2026-12-24|09:00": true,
+        "2026-12-24|11:30": false,
+        "2026-12-24|14:00": true,
+        "2026-12-24|16:30": false,
+        "2026-12-25|09:00": true,
+        "2026-12-25|11:30": false,
+        "2026-12-25|14:00": true,
+        "2026-12-25|16:30": false,
+        "2026-12-26|09:00": true,
+        "2026-12-26|11:30": false,
+        "2026-12-26|14:00": true,
+        "2026-12-26|16:30": false,
+        "2026-12-27|09:00": true,
+        "2026-12-27|11:30": false,
+        "2026-12-27|14:00": true,
+        "2026-12-27|16:30": false
+      },
+      "visit": {
+        "2026-12-21|09:00": false,
+        "2026-12-21|11:30": true,
+        "2026-12-21|14:00": false,
+        "2026-12-21|16:30": true,
+        "2026-12-22|09:00": false,
+        "2026-12-22|11:30": true,
+        "2026-12-22|14:00": false,
+        "2026-12-22|16:30": true,
+        "2026-12-23|09:00": false,
+        "2026-12-23|11:30": true,
+        "2026-12-23|14:00": false,
+        "2026-12-23|16:30": true,
+        "2026-12-24|09:00": false,
+        "2026-12-24|11:30": true,
+        "2026-12-24|14:00": false,
+        "2026-12-24|16:30": true,
+        "2026-12-25|09:00": false,
+        "2026-12-25|11:30": true,
+        "2026-12-25|14:00": false,
+        "2026-12-25|16:30": true,
+        "2026-12-26|09:00": false,
+        "2026-12-26|11:30": true,
+        "2026-12-26|14:00": false,
+        "2026-12-26|16:30": true,
+        "2026-12-27|09:00": false,
+        "2026-12-27|11:30": true,
+        "2026-12-27|14:00": false,
+        "2026-12-27|16:30": true
+      }
+    }
+  }
+}
